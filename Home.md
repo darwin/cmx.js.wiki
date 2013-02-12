@@ -19,4 +19,6 @@ Simple comix source may look like this: (view it [http://cmx.io/#4772996](http:/
   </scene>
 ```
 
-Comix document is HTML document which includes `cmx.css` stylesheet, `cmx.js` script and defines one or more scenes using custom tags.
+Comix document is HTML document which includes `cmx.css` stylesheet, `cmx.js` script and defines one or more scenes using custom tags. You are free to add your own HTML content outside scene tags.
+
+Note: This wiki is work in progress. Hopefully I will add more documentation later.
