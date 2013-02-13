@@ -1,6 +1,6 @@
 I assume you are familiar with HTML.
 
-Simple comix source may look like this: (view it [http://cmx.io/#4772996](http://cmx.io/#4772996), edit it [http://cmx.io/edit/#4772996](http://cmx.io/edit/#4772996))
+Simple comics source may look like this: (view it [http://cmx.io/#4772996](http://cmx.io/#4772996), edit it [http://cmx.io/edit/#4772996](http://cmx.io/edit/#4772996))
 ```
 <!DOCTYPE html>
 <meta charset="utf-8">
@@ -19,6 +19,6 @@ Simple comix source may look like this: (view it [http://cmx.io/#4772996](http:/
   </scene>
 ```
 
-Comix document is HTML document which includes `cmx.css` stylesheet, `cmx.js` script and defines one or more scenes using custom tags. You are free to add your own HTML content outside scene tags.
+Comics document is a HTML document which includes `cmx.css` stylesheet, `cmx.js` script and defines one or more scenes using custom tags. You are free to add your own HTML content outside scene tags.
 
 Note: This wiki is work in progress. Hopefully I will add more documentation later.
