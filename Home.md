@@ -1,6 +1,6 @@
 I assume you are familiar with HTML.
 
-Simple comics source may look like this: (view it [http://cmx.io/#4772996](http://cmx.io/#4772996), edit it [http://cmx.io/edit/#4772996](http://cmx.io/edit/#4772996))
+A simple comics source may look like this: (view it [http://cmx.io/#4772996](http://cmx.io/#4772996), edit it [http://cmx.io/edit/#4772996](http://cmx.io/edit/#4772996))
 ```
 <!DOCTYPE html>
 <meta charset="utf-8">
