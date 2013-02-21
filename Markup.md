@@ -3,9 +3,9 @@ TODO: document markup here
 Every comic starts with a `<scene>`, in the scene you can place your elements.
 
 elements:
-* <label>
-* <drawing>
-* <actor>
+* `<label>`
+* `<drawing>`
+* `<actor>`
 
 ### label
 You can add labels to a scene, this is basically just text in a frame.
